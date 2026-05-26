@@ -1,0 +1,5 @@
+Repositorio: es un sistema o lugar de almacenamiento digital centralizado donde se organizan, almacenan y mantienen seguros diversos recursos, como código fuente, documentos, datos o archivos, permitiendo su fácil acceso, búsqueda y colaboración
+
+commit: Un commit es un punto de guardado permanente o una "fotografía" del estado de tu proyecto en un momento específico
+
+push:  es el comando utilizado para transferir y subir tus confirmaciones (commits) desde el repositorio local de tu computadora hacia un repositorio remoto
